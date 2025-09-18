@@ -10,7 +10,8 @@ I am Mark Karevin D. Perfecto, with a flair for coding and database management s
 
 ## Certification
 
-- [NoSQL and DBaaS 101](https://courses.cognitiveclass.ai/certificates/c06b005ce8f547f9882e3335b19e60cb) 
+- [NoSQL and DBaaS 101](https://courses.cognitiveclass.ai/certificates/c06b005ce8f547f9882e3335b19e60cb)
+- [AWS S3 Basics]([https://coursera.org/share/70002f3275567d5b52ac19154914cdaf]) 
 
 ## Skill Sets
 
